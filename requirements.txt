@@ -1,0 +1,15 @@
+google-genai
+python-dotenv
+gradio
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+faiss-cpu
+pypdf
+sentence-transformers
+langchain-huggingface
+mcp
+langsmith
+langchain-text-splitters
+protobuf
